@@ -1,0 +1,23 @@
+.github/workflows/osv-scanner-pr.yaml
+  s_bd105cebe0e8c2::t_e1b63b1202ec63 13
+.github/workflows/osv-scanner-scheduled.yaml
+  s_bd105cebe0e8c2::t_4a2056927a10f4 13
+Cargo.lock
+  s_bd105cebe0e8c2::t_6fd9302f791163 664,666,669,727,748,757,865,867
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6424f3a1b1af69bb5f9e01d644b77ac7fdc6ccb0",
+  "prompts": {},
+  "sessions": {
+    "s_bd105cebe0e8c2": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2c05d-3738-7136-b527-5a5b53976b75",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Karn Wong <karn@karnwong.me>"
+    }
+  }
+}
